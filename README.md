@@ -1,0 +1,1 @@
+# occupation-pinyin-characters-sentence-typing
